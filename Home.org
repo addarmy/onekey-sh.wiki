@@ -1,8 +1,8 @@
-## ① 一键搭建ss-panel后端节点
+* ① 一键搭建ss-panel后端节点
 #+BEGIN_QUOTE
 yum install wget -y && wget -N --no-check-certificate https://raw.githubusercontent.com/addarmy/onekey-sh/master/node.sh && chmod +x node.sh && ./node.sh
 #+END_QUOTE
-### 如需修改配置
+*** 如需修改配置
 #+BEGIN_QUOTE
 vi /root/shadowsocks/userapiconfig.py
 #+END_QUOTE
