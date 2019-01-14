@@ -16,3 +16,7 @@
 修改SSH端口
 
 `vi /etc/ssh/sshd_config`
+
+重启SSH服务
+
+`service sshd restart `
