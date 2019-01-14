@@ -12,3 +12,7 @@
 `crontab -e`
 
 `0 5 * * * /sbin/reboot`
+
+修改SSH端口
+
+`vi /etc/ssh/sshd_config`
