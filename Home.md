@@ -1,4 +1,4 @@
 ## ① 一键搭建ss-panel后端节点
-`yum install wget -y && wget -N --no-check-certificate https://raw.githubusercontent.com/addarmy/ss-panel-v3/master/node.sh && chmod +x node.sh && ./node.sh`
+`yum install wget -y && wget -N --no-check-certificate https://raw.githubusercontent.com/addarmy/onekey-sh/master/node.sh && chmod +x node.sh && ./node.sh`
 ### 如需修改配置
 `vi /root/shadowsocks/userapiconfig.py`
