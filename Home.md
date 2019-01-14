@@ -10,4 +10,5 @@
 每天5点自动重启
 
 `crontab -e`
+
 `0 5 * * * /sbin/reboot`
