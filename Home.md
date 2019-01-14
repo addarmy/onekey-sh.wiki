@@ -1,0 +1,1 @@
+`wget -N --no-check-certificate https://raw.githubusercontent.com/addarmy/ss-panel-v3-mod_Uim/master/node.sh && chmod +x node.sh && ./node.sh`
