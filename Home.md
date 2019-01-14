@@ -6,3 +6,8 @@
 2. 如需修改配置
 
 `vi /root/shadowsocks/userapiconfig.py`
+
+每天5点自动重启
+
+`crontab -e`
+`0 5 * * * /sbin/reboot`
