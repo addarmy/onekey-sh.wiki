@@ -20,3 +20,7 @@
 重启SSH服务
 
 `service sshd restart `
+
+修改网卡
+
+`vi /etc/sysconfig/network-scripts/ifcfg-eth0`
