@@ -24,3 +24,11 @@
 修改网卡
 
 `vi /etc/sysconfig/network-scripts/ifcfg-eth0`
+
+修改时间
+
+`yum -y install ntpdate ntp`
+
+`cp /usr/share/zoneinfo/Asia/Shanghai /etc/localtime`
+
+`ntpdate time.windows.com`
